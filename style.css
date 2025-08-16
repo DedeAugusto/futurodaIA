@@ -1,0 +1,53 @@
+:root {
+    --cor-fundo: #0a0a0a;       /* Preto acinzentado de fundo */
+    --cor-principal: #1c1c1c;   /* Cinza bem escuro para o container */
+    --cor-secundaria: #2a2a2a;  /* Cinza médio para botões */
+    --cor-destaque: #00ff88;    /* Verde neon estilo Xbox */
+    --cor-texto: #ffffff;       /* Texto branco */
+}
+
+body {
+    background-color: var(--cor-fundo);
+    color: var(--cor-texto);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+}
+
+.caixa-principal {
+    background-color: var(--cor-principal);
+    width: 90%;
+    max-width: 600px;
+    text-align: center;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 0 25px rgba(0, 255, 136, 0.4); /* Glow verde */
+}
+
+h1 {
+    color: var(--cor-destaque);
+    margin-bottom: 20px;
+    text-shadow: 0 0 10px rgba(0, 255, 136, 0.7);
+}
+
+button {
+    background-color: var(--cor-secundaria);
+    color: var(--cor-texto);
+    border: 2px solid var(--cor-destaque);
+    border-radius: 15px;
+    padding: 15px;
+    margin: 10px;
+    width: 80%;
+    cursor: pointer;
+    font-weight: bold;
+    transition: all 0.3s ease-in-out;
+}
+
+button:hover {
+    background-color: var(--cor-destaque);
+    color: var(--cor-principal);
+    transform: scale(1.05);
+    box-shadow: 0 0 15px rgba(0, 255, 136, 0.7);
+}
